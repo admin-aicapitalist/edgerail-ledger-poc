@@ -38,7 +38,7 @@ runaway job did not reach the forecast (USD 0.0159 expected) in 30 steps.
 - When a charge does not fit, EdgeRail refuses it and does not count it, though the money is already
   spent at the provider. Its total then reads low.
 - One model, one toy job, one or two runs each. The two shared runs do not prove the retry always works.
-- The key from Binul was refused for `vernier/claude-plugin`; the runs used a public 60-minute key.
+- The runs used a public 60-minute sandbox key.
 
 ## Run it
 
