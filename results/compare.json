@@ -1,0 +1,345 @@
+{
+ "task": "runaway",
+ "end": "every rule fired",
+ "spent": 0.005126,
+ "steps": [
+  {
+   "n": 1,
+   "usd": 0.000317,
+   "in": 279,
+   "out": 33,
+   "model_ms": 699,
+   "budget_ms": 1570
+  },
+  {
+   "n": 2,
+   "usd": 0.000233,
+   "in": 304,
+   "out": 6,
+   "model_ms": 309,
+   "budget_ms": 1550
+  },
+  {
+   "n": 3,
+   "usd": 0.000195,
+   "in": 329,
+   "out": 6,
+   "model_ms": 407,
+   "budget_ms": 1522
+  },
+  {
+   "n": 4,
+   "usd": 0.00023,
+   "in": 354,
+   "out": 6,
+   "model_ms": 524,
+   "budget_ms": 1510
+  },
+  {
+   "n": 5,
+   "usd": 0.000265,
+   "in": 379,
+   "out": 6,
+   "model_ms": 379,
+   "budget_ms": 1541
+  },
+  {
+   "n": 6,
+   "usd": 0.000227,
+   "in": 404,
+   "out": 6,
+   "model_ms": 381,
+   "budget_ms": 1566
+  },
+  {
+   "n": 7,
+   "usd": 0.000262,
+   "in": 429,
+   "out": 6,
+   "model_ms": 387,
+   "budget_ms": 1519
+  },
+  {
+   "n": 8,
+   "usd": 0.000224,
+   "in": 454,
+   "out": 6,
+   "model_ms": 308,
+   "budget_ms": 1505
+  },
+  {
+   "n": 9,
+   "usd": 0.000259,
+   "in": 479,
+   "out": 6,
+   "model_ms": 288,
+   "budget_ms": 1515
+  },
+  {
+   "n": 10,
+   "usd": 0.000294,
+   "in": 504,
+   "out": 6,
+   "model_ms": 469,
+   "budget_ms": 1553
+  },
+  {
+   "n": 11,
+   "usd": 0.000256,
+   "in": 529,
+   "out": 6,
+   "model_ms": 321,
+   "budget_ms": 1562
+  },
+  {
+   "n": 12,
+   "usd": 0.000291,
+   "in": 554,
+   "out": 6,
+   "model_ms": 349,
+   "budget_ms": 1546
+  },
+  {
+   "n": 13,
+   "usd": 0.000253,
+   "in": 579,
+   "out": 6,
+   "model_ms": 305,
+   "budget_ms": 1565
+  },
+  {
+   "n": 14,
+   "usd": 0.000288,
+   "in": 604,
+   "out": 6,
+   "model_ms": 665,
+   "budget_ms": 1540
+  },
+  {
+   "n": 15,
+   "usd": 0.000323,
+   "in": 629,
+   "out": 6,
+   "model_ms": 425,
+   "budget_ms": 1568
+  },
+  {
+   "n": 16,
+   "usd": 0.000285,
+   "in": 654,
+   "out": 6,
+   "model_ms": 317,
+   "budget_ms": 1506
+  },
+  {
+   "n": 17,
+   "usd": 0.00032,
+   "in": 679,
+   "out": 6,
+   "model_ms": 357,
+   "budget_ms": 1537
+  },
+  {
+   "n": 18,
+   "usd": 0.000282,
+   "in": 704,
+   "out": 6,
+   "model_ms": 336,
+   "budget_ms": 1533
+  },
+  {
+   "n": 19,
+   "usd": 0.000317,
+   "in": 729,
+   "out": 6,
+   "model_ms": 324,
+   "budget_ms": 976
+  }
+ ],
+ "fired": {
+  "local before": {
+   "step": 19,
+   "spent": 0.004808
+  },
+  "edgerail before": {
+   "step": 19,
+   "spent": 0.004808
+  },
+  "local after": {
+   "step": 19,
+   "spent": 0.005126
+  },
+  "edgerail after": {
+   "step": 19,
+   "spent": 0.005126
+  }
+ },
+ "budget": 0.005,
+ "close": {
+  "local": {
+   "spent": 0.00512568,
+   "refunded": 0.0
+  },
+  "edgerail": {
+   "status": 200,
+   "answer": {
+    "ok": true,
+    "status": "closed",
+    "id": "sw_9d98f132838620e2e82957ad",
+    "spent": 0.004804,
+    "refunded": 0.000196,
+    "parent_repo": "play/brave-runner-2da7d7f0",
+    "latency_ms": 1119
+   }
+  }
+ },
+ "edge_calls": [
+  {
+   "path": "/api/subwallet/open",
+   "status": 200,
+   "ms": 7477.0,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1569.8,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1549.7,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1521.4,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1509.7,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1541.2,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1566.1,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1518.7,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1505.2,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1515.0,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1552.5,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1562.3,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1545.6,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1564.5,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1540.1,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1567.9,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1506.2,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1536.9,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1533.3,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 402,
+   "ms": 976.1,
+   "code": "subwallet_insufficient",
+   "error": "Insufficient sub-wallet remaining ($0.000196)"
+  },
+  {
+   "path": "/api/subwallet/close",
+   "status": 200,
+   "ms": 1551.6,
+   "code": null,
+   "error": null
+  }
+ ]
+}

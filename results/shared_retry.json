@@ -1,0 +1,381 @@
+{
+ "budget": 0.005,
+ "spent": 0.005016,
+ "end": [
+  "stopped by edgerail before model call 11",
+  "stopped by edgerail before model call 11"
+ ],
+ "agents": [
+  {
+   "task": "runaway",
+   "end": "stopped by edgerail before model call 11",
+   "spent": 0.002508,
+   "steps": [
+    {
+     "n": 1,
+     "usd": 0.000317,
+     "in": 279,
+     "out": 33,
+     "model_ms": 533,
+     "budget_ms": 1552
+    },
+    {
+     "n": 2,
+     "usd": 0.000233,
+     "in": 304,
+     "out": 6,
+     "model_ms": 332,
+     "budget_ms": 1540
+    },
+    {
+     "n": 3,
+     "usd": 0.000195,
+     "in": 329,
+     "out": 6,
+     "model_ms": 332,
+     "budget_ms": 1628
+    },
+    {
+     "n": 4,
+     "usd": 0.00023,
+     "in": 354,
+     "out": 6,
+     "model_ms": 349,
+     "budget_ms": 1559
+    },
+    {
+     "n": 5,
+     "usd": 0.000265,
+     "in": 379,
+     "out": 6,
+     "model_ms": 325,
+     "budget_ms": 1544
+    },
+    {
+     "n": 6,
+     "usd": 0.000227,
+     "in": 404,
+     "out": 6,
+     "model_ms": 344,
+     "budget_ms": 1566
+    },
+    {
+     "n": 7,
+     "usd": 0.000262,
+     "in": 429,
+     "out": 6,
+     "model_ms": 304,
+     "budget_ms": 1545
+    },
+    {
+     "n": 8,
+     "usd": 0.000224,
+     "in": 454,
+     "out": 6,
+     "model_ms": 342,
+     "budget_ms": 1563
+    },
+    {
+     "n": 9,
+     "usd": 0.000259,
+     "in": 479,
+     "out": 6,
+     "model_ms": 314,
+     "budget_ms": 1534
+    },
+    {
+     "n": 10,
+     "usd": 0.000294,
+     "in": 504,
+     "out": 6,
+     "model_ms": 386,
+     "budget_ms": 1521
+    }
+   ],
+   "fired": {
+    "edgerail before": {
+     "step": 11,
+     "spent": 0.002508
+    }
+   }
+  },
+  {
+   "task": "runaway",
+   "end": "stopped by edgerail before model call 11",
+   "spent": 0.002508,
+   "steps": [
+    {
+     "n": 1,
+     "usd": 0.000317,
+     "in": 279,
+     "out": 33,
+     "model_ms": 599,
+     "budget_ms": 1573
+    },
+    {
+     "n": 2,
+     "usd": 0.000233,
+     "in": 304,
+     "out": 6,
+     "model_ms": 324,
+     "budget_ms": 1557
+    },
+    {
+     "n": 3,
+     "usd": 0.000195,
+     "in": 329,
+     "out": 6,
+     "model_ms": 292,
+     "budget_ms": 1586
+    },
+    {
+     "n": 4,
+     "usd": 0.00023,
+     "in": 354,
+     "out": 6,
+     "model_ms": 292,
+     "budget_ms": 1574
+    },
+    {
+     "n": 5,
+     "usd": 0.000265,
+     "in": 379,
+     "out": 6,
+     "model_ms": 358,
+     "budget_ms": 1496
+    },
+    {
+     "n": 6,
+     "usd": 0.000227,
+     "in": 404,
+     "out": 6,
+     "model_ms": 336,
+     "budget_ms": 1522
+    },
+    {
+     "n": 7,
+     "usd": 0.000262,
+     "in": 429,
+     "out": 6,
+     "model_ms": 433,
+     "budget_ms": 1528
+    },
+    {
+     "n": 8,
+     "usd": 0.000224,
+     "in": 454,
+     "out": 6,
+     "model_ms": 365,
+     "budget_ms": 1595
+    },
+    {
+     "n": 9,
+     "usd": 0.000259,
+     "in": 479,
+     "out": 6,
+     "model_ms": 408,
+     "budget_ms": 1536
+    },
+    {
+     "n": 10,
+     "usd": 0.000294,
+     "in": 504,
+     "out": 6,
+     "model_ms": 342,
+     "budget_ms": 2649
+    }
+   ],
+   "fired": {
+    "edgerail after": {
+     "step": 10,
+     "spent": 0.002508
+    },
+    "edgerail before": {
+     "step": 11,
+     "spent": 0.002508
+    }
+   }
+  }
+ ],
+ "own_counters_fired": [
+  false,
+  false
+ ],
+ "close": {
+  "edgerail": {
+   "status": 200,
+   "answer": {
+    "ok": true,
+    "status": "closed",
+    "id": "sw_28153dc9b7b8ffece1f8419c",
+    "spent": 0.004717999999999999,
+    "refunded": 0.000282,
+    "parent_repo": "play/brave-runner-2da7d7f0",
+    "latency_ms": 1114
+   }
+  }
+ },
+ "edge_calls": [
+  {
+   "path": "/api/subwallet/open",
+   "status": 200,
+   "ms": 7681.9,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1552.1,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1573.1,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1540.1,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1556.6,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1628.0,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1585.7,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1573.7,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1559.0,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1495.6,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1543.8,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1522.1,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1565.7,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1544.6,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1527.6,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1562.5,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1594.8,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1534.1,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1536.3,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 409,
+   "ms": 1330.3,
+   "code": null,
+   "error": "Spend failed (race or insufficient remaining)"
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1520.8,
+   "code": null,
+   "error": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 402,
+   "ms": 1018.7,
+   "code": "subwallet_insufficient",
+   "error": "Insufficient sub-wallet remaining ($0.000282)"
+  },
+  {
+   "path": "/api/subwallet/close",
+   "status": 200,
+   "ms": 1543.9,
+   "code": null,
+   "error": null
+  }
+ ]
+}

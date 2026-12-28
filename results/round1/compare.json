@@ -1,0 +1,466 @@
+{
+ "task": "runaway",
+ "end": "max steps",
+ "spent": 0.009158,
+ "steps": [
+  {
+   "n": 1,
+   "usd": 0.000299,
+   "in": 279,
+   "out": 29,
+   "model_ms": 645,
+   "budget_ms": 1576
+  },
+  {
+   "n": 2,
+   "usd": 0.000233,
+   "in": 304,
+   "out": 6,
+   "model_ms": 414,
+   "budget_ms": 1564
+  },
+  {
+   "n": 3,
+   "usd": 0.000195,
+   "in": 329,
+   "out": 6,
+   "model_ms": 392,
+   "budget_ms": 1749
+  },
+  {
+   "n": 4,
+   "usd": 0.00023,
+   "in": 354,
+   "out": 6,
+   "model_ms": 366,
+   "budget_ms": 1510
+  },
+  {
+   "n": 5,
+   "usd": 0.000265,
+   "in": 379,
+   "out": 6,
+   "model_ms": 372,
+   "budget_ms": 1589
+  },
+  {
+   "n": 6,
+   "usd": 0.000227,
+   "in": 404,
+   "out": 6,
+   "model_ms": 334,
+   "budget_ms": 1560
+  },
+  {
+   "n": 7,
+   "usd": 0.000262,
+   "in": 429,
+   "out": 6,
+   "model_ms": 361,
+   "budget_ms": 1557
+  },
+  {
+   "n": 8,
+   "usd": 0.000224,
+   "in": 454,
+   "out": 6,
+   "model_ms": 370,
+   "budget_ms": 1573
+  },
+  {
+   "n": 9,
+   "usd": 0.000259,
+   "in": 479,
+   "out": 6,
+   "model_ms": 398,
+   "budget_ms": 1597
+  },
+  {
+   "n": 10,
+   "usd": 0.000294,
+   "in": 504,
+   "out": 6,
+   "model_ms": 360,
+   "budget_ms": 1547
+  },
+  {
+   "n": 11,
+   "usd": 0.000256,
+   "in": 529,
+   "out": 6,
+   "model_ms": 334,
+   "budget_ms": 1531
+  },
+  {
+   "n": 12,
+   "usd": 0.000291,
+   "in": 554,
+   "out": 6,
+   "model_ms": 395,
+   "budget_ms": 1560
+  },
+  {
+   "n": 13,
+   "usd": 0.000253,
+   "in": 579,
+   "out": 6,
+   "model_ms": 328,
+   "budget_ms": 1533
+  },
+  {
+   "n": 14,
+   "usd": 0.000288,
+   "in": 604,
+   "out": 6,
+   "model_ms": 446,
+   "budget_ms": 1593
+  },
+  {
+   "n": 15,
+   "usd": 0.000323,
+   "in": 629,
+   "out": 6,
+   "model_ms": 466,
+   "budget_ms": 1562
+  },
+  {
+   "n": 16,
+   "usd": 0.000285,
+   "in": 654,
+   "out": 6,
+   "model_ms": 327,
+   "budget_ms": 1555
+  },
+  {
+   "n": 17,
+   "usd": 0.00032,
+   "in": 679,
+   "out": 6,
+   "model_ms": 372,
+   "budget_ms": 1532
+  },
+  {
+   "n": 18,
+   "usd": 0.000282,
+   "in": 704,
+   "out": 6,
+   "model_ms": 403,
+   "budget_ms": 1556
+  },
+  {
+   "n": 19,
+   "usd": 0.000317,
+   "in": 729,
+   "out": 6,
+   "model_ms": 379,
+   "budget_ms": 1562
+  },
+  {
+   "n": 20,
+   "usd": 0.000352,
+   "in": 754,
+   "out": 6,
+   "model_ms": 380,
+   "budget_ms": 1587
+  },
+  {
+   "n": 21,
+   "usd": 0.000314,
+   "in": 779,
+   "out": 6,
+   "model_ms": 377,
+   "budget_ms": 1597
+  },
+  {
+   "n": 22,
+   "usd": 0.000349,
+   "in": 804,
+   "out": 6,
+   "model_ms": 412,
+   "budget_ms": 1566
+  },
+  {
+   "n": 23,
+   "usd": 0.000384,
+   "in": 829,
+   "out": 6,
+   "model_ms": 380,
+   "budget_ms": 1506
+  },
+  {
+   "n": 24,
+   "usd": 0.000346,
+   "in": 854,
+   "out": 6,
+   "model_ms": 399,
+   "budget_ms": 1553
+  },
+  {
+   "n": 25,
+   "usd": 0.000381,
+   "in": 879,
+   "out": 6,
+   "model_ms": 375,
+   "budget_ms": 1597
+  },
+  {
+   "n": 26,
+   "usd": 0.000344,
+   "in": 904,
+   "out": 6,
+   "model_ms": 411,
+   "budget_ms": 1527
+  },
+  {
+   "n": 27,
+   "usd": 0.000379,
+   "in": 929,
+   "out": 6,
+   "model_ms": 412,
+   "budget_ms": 1563
+  },
+  {
+   "n": 28,
+   "usd": 0.000414,
+   "in": 954,
+   "out": 6,
+   "model_ms": 359,
+   "budget_ms": 1514
+  },
+  {
+   "n": 29,
+   "usd": 0.000376,
+   "in": 979,
+   "out": 6,
+   "model_ms": 363,
+   "budget_ms": 1533
+  },
+  {
+   "n": 30,
+   "usd": 0.000411,
+   "in": 1004,
+   "out": 6,
+   "model_ms": 371,
+   "budget_ms": 1577
+  }
+ ],
+ "fired": {},
+ "budget": 0.01587,
+ "close": {
+  "local": {
+   "spent": 0.00915844,
+   "refunded": 0.006711559999999998
+  },
+  "edgerail": {
+   "status": 200,
+   "answer": {
+    "ok": true,
+    "status": "closed",
+    "id": "sw_fab8d1b8774c19c89af2d91d",
+    "spent": 0.009153,
+    "refunded": 0.006717,
+    "parent_repo": "play/brave-runner-2da7d7f0",
+    "latency_ms": 1141
+   }
+  }
+ },
+ "edge_calls": [
+  {
+   "path": "/api/subwallet/open",
+   "status": 200,
+   "ms": 7801.2,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1575.5,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1563.7,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1749.3,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1509.8,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1588.6,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1559.7,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1556.9,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1573.4,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1596.9,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1546.9,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1530.6,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1559.9,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1532.7,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1593.3,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1562.4,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1554.5,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1531.7,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1555.5,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1561.9,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1586.8,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1596.7,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1565.6,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1506.1,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1553.2,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1597.3,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1527.2,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1563.1,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1513.8,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1532.9,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/spend",
+   "status": 200,
+   "ms": 1577.0,
+   "code": null
+  },
+  {
+   "path": "/api/subwallet/close",
+   "status": 200,
+   "ms": 1592.9,
+   "code": null
+  }
+ ],
+ "forecast": {
+  "low": 0.00601,
+  "expected": 0.01587,
+  "high": 0.09381
+ }
+}
